@@ -313,7 +313,7 @@ const StudentImpact = () => {
               className="md:col-span-2 md:row-span-2 bg-white/[0.03] backdrop-blur-xl border border-white/10 hover:border-cyan-400/40 transition-all duration-300 shadow-[0_8px_32px_rgba(0,0,0,0.45)] rounded-xl overflow-hidden group relative aspect-video md:aspect-auto"
             >
               <img
-                src="/bhawanamamportfolio/images/phd-1.jpeg"
+                src="/Portfolio/images/phd-1.jpeg"
                 alt="Ph.D. Thesis Defense & Viva Voce"
                 className="w-full h-full object-cover"
                 onError={(e) => {
@@ -339,7 +339,7 @@ const StudentImpact = () => {
               className="bg-white/[0.03] backdrop-blur-xl border border-white/10 hover:border-violet-400/40 transition-all duration-300 shadow-[0_8px_32px_rgba(0,0,0,0.45)] rounded-xl overflow-hidden group relative aspect-video"
             >
               <img
-                src="/bhawanamamportfolio/images/phd-2.jpeg"
+                src="/Portfolio/images/phd-2.jpeg"
                 alt="Doctoral Convocation Ceremony"
                 className="w-full h-full object-cover"
                 onError={(e) => {
@@ -363,7 +363,7 @@ const StudentImpact = () => {
               className="bg-white/[0.03] backdrop-blur-xl border border-white/10 hover:border-cyan-400/40 transition-all duration-300 shadow-[0_8px_32px_rgba(0,0,0,0.45)] rounded-xl overflow-hidden group relative aspect-video"
             >
               <img
-                src="/bhawanamamportfolio/images/phd-2.jpeg"
+                src="/Portfolio/images/phd-2.jpeg"
                 alt="Deep Learning & Computer Vision Research"
                 className="w-full h-full object-cover"
                 onError={(e) => {

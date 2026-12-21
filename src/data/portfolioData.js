@@ -16,11 +16,11 @@ export const portfolioData = {
     impactSummary: "Bridging academic rigor with next-gen intelligence. 18+ years of engineering mentorship, and award-winning research at the intersection of AI, neural networks, and computer science.",
     teachingPhilosophy: "Empowering students to become problem-solvers through hands-on learning, industry collaboration, and cutting-edge research exposure in AI and computer science.",
     currentResearchFocus: "Automatic Number Plate Recognition (ANPR) systems using YOLO-based deep learning with anomaly detection for intelligent transportation systems.",
-    photo: "/bhawanamamportfolio/images/dr-bhawana.png",
+    photo: "/Portfolio/images/dr-bhawana.png",
     phdPhotos: [
-      "/bhawanamamportfolio/images/phd-1.jpeg",
-      "/bhawanamamportfolio/images/phd-2.jpeg",
-      "/bhawanamamportfolio/images/phd-2.jpeg",
+      "/Portfolio/images/phd-1.jpeg",
+      "/Portfolio/images/phd-2.jpeg",
+      "/Portfolio/images/phd-2.jpeg",
     ]
   },
 
